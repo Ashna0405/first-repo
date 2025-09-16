@@ -1,0 +1,9 @@
+Python virtual environment folder
+venv/
+
+Python cache folder
+pycache/
+
+macOS specific files
+.DS_Store
+
