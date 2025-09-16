@@ -38,8 +38,7 @@ To run this project on your local machine, follow these steps:
 
 Clone the repository:
 
-git clone [https://github.com/your-username/Nexus-AI-Assistant.git](https://github.com/your-username/Nexus-AI-Assistant.git)
-
+git clone git clone https://github.com/Ashna0405/first-repo.git
 Navigate to the project directory:
 
 cd Nexus-AI-Assistant
